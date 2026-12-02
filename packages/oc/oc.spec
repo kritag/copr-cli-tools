@@ -1,7 +1,7 @@
 %global debug_package %{nil}
 
 Name:           oc
-Version:        5.0.1
+Version:        5.0.3
 Release:        1%{?dist}
 Summary:        OpenShift command-line client
 
