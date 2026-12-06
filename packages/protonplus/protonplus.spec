@@ -1,5 +1,5 @@
 Name:           protonplus
-Version:        0.6.9
+Version:        0.6.10
 Release:        1%{?dist}
 Summary:        Modern compatibility tools manager for Steam and other game launchers
 
