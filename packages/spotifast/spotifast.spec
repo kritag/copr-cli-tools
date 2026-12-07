@@ -5,7 +5,7 @@
 %global tarball_dir spotifast-v%{version}-%{_arch}-unknown-linux-gnu
 
 Name:           spotifast
-Version:        0.17.3
+Version:        0.18.0
 Release:        1%{?dist}
 Summary:        Native, fast Spotify client
 

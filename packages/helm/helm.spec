@@ -1,7 +1,7 @@
 %global debug_package %{nil}
 
 Name:           helm
-Version:        4.3.2
+Version:        4.3.3
 Release:        2%{?dist}
 Summary:        Kubernetes package manager
 
