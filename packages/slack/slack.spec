@@ -2,7 +2,7 @@
 %global _build_id_links none
 
 Name:           slack
-Version:        4.53.287
+Version:        4.53.304
 Release:        4%{?dist}
 Summary:        Team communication app for Linux
 
