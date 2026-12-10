@@ -1,7 +1,7 @@
 %global debug_package %{nil}
 
 Name:           flux-operator-mcp
-Version:        0.64.1
+Version:        0.65.0
 Release:        1%{?dist}
 Summary:        MCP server for debugging Flux CD on live Kubernetes clusters
 
