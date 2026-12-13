@@ -1,5 +1,5 @@
 Name:           yq
-Version:        4.54.3
+Version:        4.55.1
 Release:        1%{?dist}
 Summary:        Portable YAML, JSON, XML, CSV, and TOML processor
 
