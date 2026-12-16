@@ -25,6 +25,7 @@ BuildRequires:  pkgconfig(libarchive)
 BuildRequires:  pkgconfig(libnotify)
 BuildRequires:  pkgconfig(libsoup-3.0)
 BuildRequires:  pkgconfig(sdl3) >= 3.2.0
+BuildRequires:  pkgconfig(yaml-0.1)
 
 %description
 ProtonPlus is a GTK4/libadwaita manager for compatibility tools such as
