@@ -1,8 +1,8 @@
-%global commit      f2fd73c454f51e2e943223b4520a43ef163ba4c9
+%global commit      4bc5de05519e873875b77ad3e526bae59986d085
 %global shortcommit %(c=%{commit}; echo ${c:0:7})
 
 Name:           tinty
-Version:        0.35.0^20261125gitf2fd73c
+Version:        0.35.0^20261220git4bc5de0
 Release:        1%{?dist}
 Summary:        A base16 and base24 color scheme manager
 
