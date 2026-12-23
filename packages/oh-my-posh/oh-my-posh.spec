@@ -1,7 +1,7 @@
 %global debug_package %{nil}
 
 Name:           oh-my-posh
-Version:        33.4.2
+Version:        33.4.4
 Release:        2%{?dist}
 Summary:        A prompt theme engine for any shell
 

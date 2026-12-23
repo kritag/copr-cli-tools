@@ -1,7 +1,7 @@
 %global debug_package %{nil}
 
 Name:           obsidian
-Version:        1.15.1
+Version:        1.16.2
 Release:        3%{?dist}
 Summary:        Knowledge base application for Markdown notes
 
