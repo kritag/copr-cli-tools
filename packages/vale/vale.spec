@@ -1,7 +1,7 @@
 %global debug_package %{nil}
 
 Name:           vale
-Version:        3.33.1
+Version:        3.33.2
 Release:        1%{?dist}
 Summary:        A linter for prose
 
